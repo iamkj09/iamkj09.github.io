@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kyle Juaneza portfolio</title>
+<meta name="claude:search" content="A one-page personal portfolio for a remote customer support specialist and virtual assistant. Visitors read the services offered, a timeline of past roles, a work sample, tools and education, and can copy an email address to get in touch. It looks like a clean freelancer landing page with a photo, light blue bands and pink accents, similar to an online resume or VA profile site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;
+--sea:light-dark(#bfe3ee,#123341);--land:light-dark(#fbfbf2,#0d1c24);--ink:light-dark(#13242e,#eaf3f5);
+--soft:light-dark(#3d5361,#a9c0c9);--brown:light-dark(#a8551b,#e39a62);--pink:light-dark(#d6127e,#ff5fae);
+--card:light-dark(#ffffff,#132a35);--line:light-dark(#d8e6ea,#21404d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--land);color:var(--ink);font:16.5px/1.6 Overpass,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:var(--pink)}
+h1,h2,h3{line-height:1.08;margin:0}
+h1{font-size:clamp(36px,6vw,54px);font-weight:800}
+h2{font-size:clamp(28px,4vw,38px);font-weight:800;margin-bottom:8px}
+h3{font-size:19px;font-weight:800}
+p{margin:0}
+.band{padding-block:clamp(32px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.lead{color:var(--soft);max-width:62ch;font-size:17px}
+
+nav{position:sticky;top:0;z-index:5;background:var(--land);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:18px;align-items:center;padding:12px max(5vw,16px);overflow-x:auto}
+nav b{margin-right:auto;white-space:nowrap}
+nav a{color:var(--ink);text-decoration:none;white-space:nowrap;font-weight:600}
+nav a:hover,nav a:focus-visible{color:var(--pink)}
+
+.hero{background:var(--sea)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.role{font-size:clamp(19px,2.4vw,24px);font-weight:600;color:var(--brown);margin:14px 0 18px}
+.hero .lead{color:var(--ink)}
+.facts{display:flex;flex-wrap:wrap;gap:12px 28px;margin:26px 0}
+.facts div{display:flex;flex-direction:column}
+.facts strong{font-size:clamp(30px,4vw,40px);font-weight:800;line-height:1}
+.facts span{font-size:14px;color:var(--soft)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 20px;border-radius:999px;font:inherit;font-weight:800;border:2px solid var(--pink);background:var(--pink);color:#fff;text-decoration:none;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn:focus-visible{outline:3px solid var(--brown);outline-offset:3px}
+.mail{font-weight:600;overflow-wrap:anywhere}
+.note{font-size:14px;color:var(--soft);min-height:1.4em;margin-top:6px}
+.photo{position:relative;justify-self:center;width:min(100%,380px)}
+.photo::before{content:"";position:absolute;inset:18px -18px -18px 18px;border-radius:28px;background:var(--pink);opacity:.9}
+.photo img{position:relative;border-radius:28px;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;background:#f3efe8}
+.tag{position:absolute;left:-12px;bottom:22px;background:var(--card);color:var(--ink);border-radius:14px;padding:10px 14px;font-size:14px;font-weight:600;box-shadow:0 8px 24px rgb(0 0 0/.15)}
+.tag i{display:inline-block;width:10px;height:10px;border-radius:50%;background:#1aa06b;margin-right:8px;font-style:normal}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin-top:28px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.svc svg{width:40px;height:40px;margin-bottom:12px}
+.svc p{color:var(--soft);margin-top:6px}
+
+.time{margin-top:30px;display:grid;gap:14px}
+.row{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr);gap:18px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.row .when{font-size:14px;color:var(--soft)}
+.row .co{font-weight:800;font-size:17px}
+.row ul{margin:8px 0 0;padding-left:18px;color:var(--soft)}
+.row.now{border-color:var(--pink)}
+.bar{height:8px;border-radius:8px;background:var(--line);margin-top:10px;position:relative;overflow:hidden}
+.bar i{position:absolute;top:0;bottom:0;border-radius:8px;background:var(--brown)}
+.row.now .bar i{background:var(--pink)}
+
+.sample{background:var(--sea)}
+.sample .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.sheet{background:var(--card);border-radius:20px;padding:18px;box-shadow:0 12px 32px rgb(0 0 0/.12)}
+.sheet .tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.sheet .tabs span{font-size:13px;padding:4px 10px;border-radius:8px;background:var(--line)}
+.sheet .tabs span:first-child{background:var(--pink);color:#fff}
+.sheet table{width:100%;border-collapse:collapse;font-size:14px}
+.sheet th,.sheet td{text-align:left;padding:8px 6px;border-top:1px solid var(--line);vertical-align:top}
+.sheet th{font-weight:800}
+.points{margin:16px 0 0;padding-left:20px}
+.points li{margin-bottom:6px}
+
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chips span{border:1.5px solid var(--ink);border-radius:999px;padding:6px 14px;font-weight:600;font-size:15px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(24px,4vw,56px)}
+.edu p+p{margin-top:6px}
+
+footer{background:var(--ink);color:var(--land)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+footer h2{color:var(--land)}
+footer p{color:var(--land);opacity:.85}
+footer .btn.ghost{color:var(--land);border-color:var(--land)}
+footer .note{color:var(--land);opacity:.8}
+
+@media(max-width:760px){
+.hero .wrap,.sample .wrap{grid-template-columns:minmax(0,1fr)}
+.photo{order:-1;width:min(78%,300px)}
+.row{grid-template-columns:minmax(0,1fr);gap:6px}
+nav a.hide{display:none}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+<b>Kyle Juaneza</b>
+<a href="#services">Services</a>
+<a href="#experience">Experience</a>
+<a href="#work" class="hide">Work sample</a>
+<a href="#contact">Contact</a>
+</div></nav>
+
+<header class="band hero"><div class="wrap">
+<div>
+<h1>Kyle Jason Juaneza</h1>
+<p class="role">Customer support specialist and virtual assistant</p>
+<p class="lead">I help businesses keep customers happy and the back office running. Six years of customer service and customer success work at JPMorgan Chase, Concentrix and Spring Financial, including leading a customer success team. Now working remotely from Cebu, Philippines.</p>
+<div class="facts">
+<div><strong>6+</strong><span>years in customer service</span></div>
+<div><strong>5</strong><span>industries: banking, outsourcing, lending, education, SaaS</span></div>
+<div><strong>2</strong><span>years leading a success team</span></div>
+</div>
+<div class="cta">
+<a class="btn" href="mailto:juanezakyle@gmail.com?subject=Virtual%20assistant%20support">Email me</a>
+<button class="btn ghost" id="copy1" type="button">Copy email</button>
+<span class="mail">juanezakyle@gmail.com</span>
+</div>
+<p class="note" id="note1" aria-live="polite"></p>
+</div>
+<div class="photo">
+<img src="photo.jpg" alt="Kyle Jason Juaneza">
+<div class="tag"><i></i>Open to remote work</div>
+</div>
+</div></header>
+
+<section class="band" id="services"><div class="wrap">
+<h2>What I can take off your plate</h2>
+<p class="lead">Hand me the daily work that keeps customers and clients moving, so you can focus on growing the business.</p>
+<div class="grid" id="svc"></div>
+</div></section>
+
+<section class="band" id="experience" style="padding-top:0"><div class="wrap">
+<h2>Where I've worked</h2>
+<p class="lead">Banking, outsourcing, lending, education and software, from front-line support to managing a customer success team.</p>
+<div class="time" id="time"></div>
+</div></section>
+
+<section class="band sample" id="work"><div class="wrap">
+<div>
+<h2>Work sample: a support playbook</h2>
+<p class="lead" style="color:var(--ink)">During training for an online customer support role, I turned hours of training videos into an 11-part guideline sheet, so every answer is quick to find during a live chat.</p>
+<ul class="points">
+<li>Each topic has the rule, an example and the exact minute in the source video</li>
+<li>Covers tools, escalations, courses, scheduling, admin steps, payments and FAQs</li>
+<li>Includes a built-in calculator for converting a customer's course balance</li>
+</ul>
+<p class="note" style="margin-top:14px">The preview shows the layout only. The company's own details stay private.</p>
+</div>
+<div class="sheet" aria-label="Preview of the guideline sheet layout">
+<div class="tabs" id="tabs"></div>
+<table>
+<thead><tr><th>Topic</th><th>Guideline</th><th>Source video</th></tr></thead>
+<tbody>
+<tr><td>Never go silent</td><td>If a case needs time, tell the customer and keep them updated. Kind, calm, reassuring tone.</td><td>—</td></tr>
+<tr><td>De-escalate first</td><td>Acknowledge, empathise, reassure. Open a case only if everything else fails.</td><td>00:42</td></tr>
+</tbody>
+</table>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap two">
+<div>
+<h2>Tools I use</h2>
+<div class="chips" id="tools"></div>
+</div>
+<div class="edu">
+<h2>Education</h2>
+<p style="margin-top:14px"><strong>BS Business Administration, Marketing Management</strong></p>
+<p>University of San Carlos, Cebu · 2015 to 2019</p>
+<p style="color:var(--soft)">Member, Society of Young Business Executives and Entrepreneurs, 2016 to 2019</p>
+</div>
+</div></section>
+
+<footer class="band" id="contact"><div class="wrap">
+<div>
+<h2>Let's work together</h2>
+<p>Tell me what's taking up your time, and I'll tell you how I can help.</p>
+</div>
+<div>
+<div class="cta">
+<a class="btn" href="mailto:juanezakyle@gmail.com?subject=Virtual%20assistant%20support">Email me</a>
+<button class="btn ghost" id="copy2" type="button">Copy email</button>
+</div>
+<p class="mail" style="margin-top:10px">juanezakyle@gmail.com</p>
+<p class="note" id="note2" aria-live="polite"></p>
+</div>
+</div></footer>
+
+<script>
+{
+const icon = p => `<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="var(--sea)"/><path d="${p}" fill="none" stroke="var(--pink)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const services = [
+ ["Customer support", "Email, chat and phone support, complaint handling and escalations, with a calm, friendly tone.", "M12 22v-3a8 8 0 0 1 16 0v3M12 21h3v6h-3zM25 21h3v6h-3zM28 27c0 2-2 3-5 3"],
+ ["Admin support", "Everyday admin tasks, scheduling and keeping your records tidy and organized.", "M12 13h16v15H12zM12 18h16M16 11v4M24 11v4"],
+ ["Client follow-ups", "Timely follow-ups, reminders and check-ins so leads and customers never go cold.", "M11 14h18v12H11zM11 14l9 7 9-7"],
+ ["Social media", "Posting and community management on Facebook, TikTok, YouTube and LinkedIn.", "M14 26l12-12M17 14h9v9"],
+ ["CRM and spreadsheets", "Keeping Salesforce, CRM tools, Google Sheets and Excel clean and up to date.", "M12 12h16v16H12zM12 18h16M12 23h16M19 12v16"],
+ ["Process guides", "Turning how-to knowledge into clear checklists and guidelines your team can follow.", "M14 12h12v16H14zM17 17h6M17 21h6M17 25h3"]
+];
+document.getElementById('svc').innerHTML = services.map(([t,d,p]) => `<div class="svc">${icon(p)}<h3>${t}</h3><p>${d}</p></div>`).join('');
+
+const start = 2019, end = 2027;
+const pos = y => ((y - start) / (end - start) * 100).toFixed(1);
+const jobs = [
+ ["Freelance Virtual Assistant", "Self-employed (remote)", "Dec 2026 to now", 2026.92, 2027, ["Admin, customer support, follow-ups, social media and CRM work for small businesses"], true],
+ ["Community Manager VA", "FreshLeads by Zoom GTM (remote)", "Oct 2026 to Dec 2026", 2026.78, 2026.94, ["Scheduled and hosted onboarding, launch and support calls with small business customers", "Handled sales tasks, showing customers how FreshLeads could help their business and keeping them on their plan", "Researched new businesses and sent lead referrals to partner companies"]],
+ ["Customer Success Manager", "Spring Financial", "Mar 2024 to Apr 2026", 2024.17, 2026.3, ["Led and coached a customer success team toward its targets", "Managed key accounts, complex escalations and team onboarding", "Worked with Sales, Product and Support on retention and upselling"]],
+ ["Marketing Program Officer", "Southwestern University PHINMA", "Jan 2023 to Mar 2024", 2023, 2024.17, ["Ran school programs and events locally and nationally", "Built partnerships with local governments and schools"]],
+ ["Account Specialist I", "JPMorgan Chase Bank", "Aug 2021 to Sep 2022", 2021.6, 2022.7, ["Resolved credit card concerns by phone", "Reached out to customers with personalized help"]],
+ ["Customer Service Representative", "Concentrix", "Mar 2020 to Aug 2021", 2020.17, 2021.6, ["Resolved complaints and processed requests", "Matched customers with the right services and devices"]],
+ ["Customer Service Intern", "Maybank Philippines", "Feb 2019 to May 2019", 2019.08, 2019.4, ["Handled account questions and credit card concerns"]]
+];
+document.getElementById('time').innerHTML = jobs.map(([r,c,w,a,b,pts,now]) =>
+ `<div class="row${now?' now':''}"><div><div class="co">${r}</div><div>${c}</div><div class="when">${w}</div><div class="bar"><i style="left:${pos(a)}%;width:${Math.max(1.5,pos(b)-pos(a))}%"></i></div></div><ul>${pts.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+
+document.getElementById('tabs').innerHTML = ["Escalations","Overview","Contacts","Chat tool","Lessons","Courses","Admin","Payments","FAQ","Forms","Calculator"].map(t=>`<span>${t}</span>`).join('');
+
+document.getElementById('tools').innerHTML = ["Salesforce","CRM tools","Slack","Google Workspace","Microsoft Office","Facebook","TikTok","LinkedIn","AI writing tools","Photoshop (basic)"].map(t=>`<span>${t}</span>`).join('');
+
+const addr = "juanezakyle@gmail.com";
+const wire = (b, n) => document.getElementById(b).addEventListener('click', () => {
+  const el = document.getElementById(n);
+  navigator.clipboard.writeText(addr).then(() => { el.textContent = "Email address copied."; })
+    .catch(() => { el.textContent = "Copy didn't work here. The address is " + addr + "."; });
+});
+wire('copy1','note1'); wire('copy2','note2');
+}
+</script>
+</body>
+</html>
