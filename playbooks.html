@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Playbooks | Kyle Juaneza</title>
+<meta name="description" content="Eight playbooks by Kyle Jason Juaneza, based on six years in customer support, customer success, sales and virtual assistant work.">
+<meta property="og:title" content="Kyle Juaneza playbooks">
+<meta property="og:description" content="How I handle escalations, onboarding calls, follow-ups, lead research, daily admin, content and team coaching.">
+<meta property="og:url" content="https://kylejuaneza.dpdns.org/playbooks.html">
+<meta name="theme-color" content="#0b6b8f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b6b8f'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3EKJ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--sea:light-dark(#bfe3ee,#123341);--land:light-dark(#fbfbf2,#0d1c24);--ink:light-dark(#13242e,#eaf3f5);--soft:light-dark(#3d5361,#a9c0c9);--brown:light-dark(#a8551b,#e39a62);--accent:light-dark(#0b6b8f,#4fc3e3);--accent-ink:light-dark(#ffffff,#06202b);--accent-soft:light-dark(#e3f2f7,#163a48);--card:light-dark(#ffffff,#132a35);--line:light-dark(#d8e6ea,#21404d)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--land);color:var(--ink);font:16.5px/1.65 Overpass,system-ui,sans-serif}
+a{color:var(--accent)}
+h1,h2,h3{line-height:1.12;margin:0}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--land) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:18px;align-items:center;padding:12px max(5vw,16px)}
+nav b{margin-right:auto;font-weight:800} nav b span{color:var(--accent)}
+nav a{color:var(--ink);font-weight:600;text-decoration:none} nav a:hover{color:var(--accent)}
+.wrap{max-width:1180px;margin:0 auto}
+header{background:linear-gradient(160deg,var(--sea),color-mix(in srgb,var(--sea) 70%,var(--land)));padding:clamp(36px,6vw,72px) max(5vw,16px)}
+header h1{font-size:clamp(34px,5.5vw,52px);font-weight:800}
+header p{max-width:62ch;margin:14px 0 0;font-size:17px}
+.eyebrow{display:inline-block;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);background:var(--card);border-radius:999px;padding:5px 12px;margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:999px;font:inherit;font-weight:800;border:2px solid var(--accent);background:var(--accent);color:var(--accent-ink);text-decoration:none;cursor:pointer;margin-top:20px}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink);margin-left:8px}
+main{display:grid;grid-template-columns:260px minmax(0,1fr);gap:clamp(24px,4vw,56px);padding:clamp(28px,4vw,56px) max(5vw,16px)}
+aside ol{position:sticky;top:84px;margin:0;padding:18px 18px 18px 38px;background:var(--card);border-radius:18px;box-shadow:0 8px 24px rgb(0 0 0/.08);font-size:15px}
+aside li{margin:6px 0} aside a{color:var(--ink);text-decoration:none;font-weight:600} aside a.on,aside a:hover{color:var(--accent)}
+.pb{background:var(--card);border-radius:22px;padding:clamp(20px,3vw,36px);margin-bottom:28px;box-shadow:0 10px 30px rgb(0 0 0/.08);border-top:5px solid var(--accent)}
+.pb h2{font-size:clamp(24px,3vw,30px);font-weight:800;margin:4px 0 10px}
+.pb h3{font-size:17px;font-weight:800;margin:22px 0 8px;color:var(--brown)}
+.from{font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin:0}
+.goal{background:var(--accent-soft);border-radius:12px;padding:12px 16px;margin:0}
+.pb ol,.pb ul{margin:0;padding-left:22px} .pb li{margin:6px 0}
+ul.check{list-style:none;padding-left:0} ul.check li{padding-left:28px;position:relative}
+ul.check li::before{content:"";position:absolute;left:2px;top:.35em;width:16px;height:16px;border-radius:5px;border:2px solid var(--accent)}
+ul.quotes{list-style:none;padding:0} ul.quotes li{border-left:4px solid var(--brown);padding:4px 14px;font-style:italic}
+.tpl{width:100%;border-collapse:collapse;font-size:15px;display:block;overflow-x:auto}
+.tpl th,.tpl td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.tpl th{background:var(--accent-soft)}
+pre{background:var(--land);border:1px dashed var(--line);border-radius:12px;padding:14px 16px;font:14.5px/1.6 ui-monospace,Consolas,monospace;white-space:pre-wrap;margin:0}
+footer{padding:28px max(5vw,16px) 48px;color:var(--soft);font-size:15px}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)} aside ol{position:static}}
+@media print{nav,aside,.btn,footer{display:none} main{display:block;padding:0} header{background:none;padding:0 0 16px} .pb{box-shadow:none;border:1px solid #ccc;break-inside:avoid-page} body{background:#fff;color:#000}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Kyle <span>Juaneza</span></b><a href="./">Portfolio</a><a href="./#contact">Contact</a></div></nav>
+<header><div class="wrap">
+<span class="eyebrow">Work samples</span>
+<h1>Playbooks</h1>
+<p>How I work, written down. Each playbook comes from a role I've held in customer support, customer success, sales and virtual assistant work, so you can see my process before we start.</p>
+<a class="btn" href="./#contact">Work with me</a><button class="btn ghost" type="button" onclick="window.print()">Save as PDF</button>
+</div></header>
+<main class="wrap">
+<aside><ol>
+<li><a href="#guide">Training into a quick-reference guide</a></li>
+<li><a href="#escalations">Upset customers and escalations</a></li>
+<li><a href="#onboarding">Customer onboarding calls</a></li>
+<li><a href="#followups">Follow-ups that keep customers</a></li>
+<li><a href="#leads">Lead research and referrals</a></li>
+<li><a href="#admin">A VA's daily admin routine</a></li>
+<li><a href="#content">Daily content and promo videos</a></li>
+<li><a href="#coaching">Coaching a support team</a></li>
+</ol></aside>
+<div>
+<article class="pb" id="guide">
+<p class="from">Featured · From online customer support training</p>
+<h2>1. Turning training into a quick-reference guide</h2>
+<p class="goal"><b>Goal:</b> answer any customer question in seconds during a live chat, without scrubbing through hours of training videos.</p>
+<h3>Steps</h3>
+<ol>
+<li><b>Watch once, note everything.</b> Write each rule as you hear it, with the video name and the minute it appears.</li>
+<li><b>Group by topic.</b> Sort notes into tabs a new agent would look for: escalations, tools, scheduling, payments, FAQs and so on.</li>
+<li><b>Use one format per row.</b> Topic, the rule in plain words, an example, and the source minute.</li>
+<li><b>Put the urgent topics first.</b> Escalations and "never go silent" rules sit on the first tab.</li>
+<li><b>Add helpers.</b> A built-in calculator for anything you would otherwise work out by hand, like a course balance.</li>
+<li><b>Test it live.</b> Use it during practice chats and fix anything that took more than a few seconds to find.</li>
+</ol>
+<h3>Row template</h3>
+<table class="tpl"><thead><tr><th>Topic</th><th>Guideline</th><th>Example</th><th>Source</th></tr></thead>
+<tbody><tr><td>Never go silent</td><td>If a case needs time, tell the customer and keep them updated.</td><td>"I'm checking this with our team now. I'll update you within the hour."</td><td>Video 2, 04:15</td></tr></tbody></table>
+</article>
+
+<article class="pb" id="escalations">
+<p class="from">From Concentrix, JPMorgan Chase and Spring Financial</p>
+<h2>2. Handling upset customers and escalations</h2>
+<p class="goal"><b>Goal:</b> calm the customer, fix what you can, and hand off cleanly when you can't, so nobody has to repeat their story.</p>
+<h3>Steps</h3>
+<ol>
+<li><b>Listen to the end.</b> Let the customer finish before you answer. Take notes as they talk.</li>
+<li><b>Acknowledge.</b> Repeat the problem back in one sentence so they know you understood.</li>
+<li><b>Empathize.</b> Name the feeling, not the blame: "I can see why that's frustrating."</li>
+<li><b>Reassure.</b> Tell them exactly what you'll do next.</li>
+<li><b>Resolve what's in your scope.</b> Check the account, fix the issue, and confirm it worked.</li>
+<li><b>Escalate only when needed.</b> Use a warm handoff with full notes, and tell the customer who will contact them and when.</li>
+<li><b>Never go silent.</b> If it takes time, update them before they have to chase you.</li>
+<li><b>Close and log.</b> Recap what was done and record it so the next agent sees the full story.</li>
+</ol>
+<h3>Phrases that help</h3>
+<ul class="quotes">
+<li>"Thank you for walking me through this. Let me make sure I have it right."</li>
+<li>"I understand how frustrating this is, and I'm going to stay with you until we have an answer."</li>
+<li>"Here's what I'm doing right now, and here's when you'll hear from me next."</li>
+</ul>
+<h3>Escalation note template</h3>
+<pre>Customer:
+Issue in one line:
+What I already checked or tried:
+What the customer is asking for:
+Urgency and promised follow-up time:
+Next owner:</pre>
+</article>
+
+<article class="pb" id="onboarding">
+<p class="from">From FreshLeads by Zoom GTM</p>
+<h2>3. Running a customer onboarding call</h2>
+<p class="goal"><b>Goal:</b> a new customer leaves the call knowing how to get value from the product and what happens next.</p>
+<h3>Before the call</h3>
+<ul class="check">
+<li>Confirm the time and send the meeting link</li>
+<li>Share a short agenda so they know what to expect</li>
+<li>Review their business, plan and any notes from sales</li>
+<li>Prepare one example that fits their business</li>
+</ul>
+<h3>Call agenda (about 30 minutes)</h3>
+<table class="tpl"><thead><tr><th>Part</th><th>What happens</th><th>Time</th></tr></thead><tbody>
+<tr><td>Welcome</td><td>Introductions and what they want to achieve</td><td>5 min</td></tr>
+<tr><td>Walkthrough</td><td>Show the features that match their goal, using their example</td><td>15 min</td></tr>
+<tr><td>First win</td><td>Help them set up or do one real task live</td><td>5 min</td></tr>
+<tr><td>Next steps</td><td>Agree on what they'll do and when we check in</td><td>5 min</td></tr>
+</tbody></table>
+<h3>Recap email template</h3>
+<pre>Subject: Your onboarding recap
+
+Hi [Name],
+
+Thanks for your time today. Here's what we covered:
+- [Feature or setup step 1]
+- [Feature or setup step 2]
+
+Your next step: [one clear action].
+I'll check in on [day] to see how it's going.
+
+Kyle</pre>
+</article>
+
+<article class="pb" id="followups">
+<p class="from">From Spring Financial and FreshLeads by Zoom GTM</p>
+<h2>4. Follow-ups that keep customers</h2>
+<p class="goal"><b>Goal:</b> stay in touch at the right moments, spot customers at risk early, and help them stay on their plan.</p>
+<h3>Follow-up rhythm</h3>
+<table class="tpl"><thead><tr><th>When</th><th>What to send</th></tr></thead><tbody>
+<tr><td>Same day</td><td>Recap of the call or purchase, with one next step</td></tr>
+<tr><td>A few days later</td><td>Quick check-in: "How did [next step] go?"</td></tr>
+<tr><td>End of week 1</td><td>One useful tip based on how they use it</td></tr>
+<tr><td>Week 2 to 4</td><td>Short review: what's working, what isn't</td></tr>
+<tr><td>Before renewal</td><td>Results so far and what's coming next</td></tr>
+</tbody></table>
+<h3>Signs a customer may leave</h3>
+<ul class="check">
+<li>They stop logging in or stop replying</li>
+<li>Repeated complaints about the same thing</li>
+<li>Questions about cancelling or downgrading</li>
+</ul>
+<h3>Saving the account</h3>
+<ol>
+<li>Reach out personally, not with a template.</li>
+<li>Ask what changed and listen.</li>
+<li>Offer a fix, a better-fitting plan or extra help.</li>
+<li>Bring in Sales, Product or Support when the fix is theirs.</li>
+<li>Follow up until it's settled.</li>
+</ol>
+</article>
+
+<article class="pb" id="leads">
+<p class="from">From FreshLeads by Zoom GTM</p>
+<h2>5. Researching leads and sending referrals</h2>
+<p class="goal"><b>Goal:</b> find new businesses that are a real fit and pass them to partners with everything needed to reach out.</p>
+<h3>Steps</h3>
+<ol>
+<li><b>Define the fit.</b> Industry, location, size and what makes them a good match.</li>
+<li><b>Search.</b> Google Maps, Facebook pages, business directories and company websites.</li>
+<li><b>Qualify.</b> Is the business active, reachable and a match for the partner's offer?</li>
+<li><b>Record.</b> One row per business in a shared sheet.</li>
+<li><b>Refer.</b> Send the lead with a short note on why it fits.</li>
+<li><b>Track.</b> Mark each lead's status and follow up on open ones.</li>
+</ol>
+<h3>Lead sheet columns</h3>
+<table class="tpl"><thead><tr><th>Business</th><th>Contact</th><th>Why it fits</th><th>Source</th><th>Status</th></tr></thead>
+<tbody><tr><td>[Name]</td><td>[Email or page]</td><td>[One line]</td><td>[Where found]</td><td>New / Sent / Replied</td></tr></tbody></table>
+</article>
+
+<article class="pb" id="admin">
+<p class="from">From my freelance virtual assistant work</p>
+<h2>6. A VA's daily admin routine</h2>
+<p class="goal"><b>Goal:</b> the client starts and ends each day knowing exactly what was handled and what needs them.</p>
+<h3>Daily routine</h3>
+<ol>
+<li><b>Inbox first.</b> Sort mail into Action, Waiting and Read later. Reply to what I can, flag what needs the client.</li>
+<li><b>Calendar check.</b> Confirm today's meetings, prepare links and notes, and spot clashes early.</li>
+<li><b>Follow-ups.</b> Send reminders and check-ins due today.</li>
+<li><b>Records.</b> Update the CRM and spreadsheets so nothing lives only in an email.</li>
+<li><b>End-of-day report.</b> A short summary the client can read in a minute.</li>
+</ol>
+<h3>End-of-day report template</h3>
+<pre>Done today:
+- 
+Waiting on others:
+- 
+Needs your decision:
+- 
+Planned for tomorrow:
+- </pre>
+</article>
+
+<article class="pb" id="content">
+<p class="from">From running The Elevate Lab on Facebook</p>
+<h2>7. Daily content and promo videos</h2>
+<p class="goal"><b>Goal:</b> post consistently, and turn a business's offer into a short video people stop scrolling for.</p>
+<h3>Post formula</h3>
+<ul class="check">
+<li><b>Hook:</b> a question or surprising line in the first seconds</li>
+<li><b>Value:</b> one clear idea, tip or story</li>
+<li><b>Call to action:</b> follow, comment, message or visit</li>
+</ul>
+<h3>Promo video process</h3>
+<ol>
+<li><b>Brief.</b> Fill in the brief below with the business.</li>
+<li><b>Script.</b> Hook, offer, proof and call to action.</li>
+<li><b>Gather footage.</b> Clips, photos, logo and brand colors.</li>
+<li><b>Edit.</b> Captions on, music that fits, branding at the end.</li>
+<li><b>Review.</b> One round of changes with the client.</li>
+<li><b>Deliver.</b> In the sizes each platform needs: vertical for Reels and TikTok, square or wide for feeds and YouTube.</li>
+</ol>
+<h3>Promo video brief</h3>
+<pre>Business and offer:
+Who it's for:
+Main message in one line:
+Where it will be posted:
+Length:
+Brand colors, logo, footage available:
+Deadline:</pre>
+</article>
+
+<article class="pb" id="coaching">
+<p class="from">From leading a customer success team at Spring Financial</p>
+<h2>8. Coaching a support team</h2>
+<p class="goal"><b>Goal:</b> help each person on the team hit their targets and get better every week.</p>
+<h3>Weekly rhythm</h3>
+<ul class="check">
+<li><b>Daily huddle:</b> today's priorities, blockers and one quick tip</li>
+<li><b>Weekly one-on-one:</b> progress toward targets, one thing going well, one thing to work on</li>
+<li><b>Call or chat reviews:</b> listen together and agree on one change</li>
+<li><b>New hire onboarding:</b> shadowing, then supervised work, then solo with check-ins</li>
+</ul>
+<h3>One-on-one template</h3>
+<pre>Wins this week:
+Numbers vs target:
+One thing to keep doing:
+One thing to improve, and how:
+Support they need from me:</pre>
+</article>
+
+</div>
+</main>
+<footer><div class="wrap">These playbooks describe my own way of working. Templates and examples are general and hold no company or customer details. © <span id="yr">2026</span> Kyle Jason Juaneza</div></footer>
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+const links = [...document.querySelectorAll('aside a')];
+const spy = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id)); }), {rootMargin:'-30% 0px -60% 0px'});
+document.querySelectorAll('.pb').forEach(s => spy.observe(s));
+</script>
+</body>
+</html>
