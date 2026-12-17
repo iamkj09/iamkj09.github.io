@@ -378,7 +378,7 @@ links.forEach(a => { const t = document.querySelector(a.getAttribute('href')); i
 <script>
 (() => {
  const c = document.getElementById('bg'), x = c.getContext('2d');
- const sp = matchMedia('(prefers-reduced-motion: reduce)').matches ? .4 : 1;
+ const sp = matchMedia('(prefers-reduced-motion: reduce)').matches ? .6 : 1;
  let w, h, dpr, pts = [], mouse = null, run = true;
  const size = () => {
   dpr = Math.min(devicePixelRatio || 1, 2); w = innerWidth; h = innerHeight;
