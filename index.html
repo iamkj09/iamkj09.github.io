@@ -83,6 +83,12 @@ nav a:hover,nav a:focus-visible{color:var(--accent)}
 .bar i{position:absolute;top:0;bottom:0;border-radius:8px;background:var(--brown)}
 .row.now .bar i{background:var(--accent)}
 
+.content{background:var(--land)}
+.content .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.fbframe{width:100%;max-width:500px;justify-self:center;border-radius:20px;overflow:hidden;background:var(--card);box-shadow:0 12px 32px rgb(0 0 0/.12)}
+.fbframe iframe{display:block;width:100%;height:640px;border:0}
+.fbbtn{display:inline-flex;gap:10px;margin-top:18px}
+.fbbtn svg{width:20px;height:20px;fill:currentColor}
 .sample{background:var(--sea)}
 .sample .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
 .sheet{background:var(--card);border-radius:20px;padding:18px;box-shadow:0 12px 32px rgb(0 0 0/.12)}
@@ -115,7 +121,7 @@ footer .links a{color:var(--land);font-weight:600}
 .reveal.in{opacity:1;transform:none}
 
 @media(max-width:760px){
-.hero .wrap,.sample .wrap{grid-template-columns:minmax(0,1fr)}
+.hero .wrap,.sample .wrap,.content .wrap{grid-template-columns:minmax(0,1fr)}
 .photo{order:-1;width:min(78%,300px)}
 .row{grid-template-columns:minmax(0,1fr);gap:6px}
 nav a.hide{display:none}
@@ -130,6 +136,7 @@ nav a.hide{display:none}
 <a href="#services">Services</a>
 <a href="#experience">Experience</a>
 <a href="#work" class="hide">Work sample</a>
+<a href="#content" class="hide">Content</a>
 <a href="#contact">Contact</a>
 </div></nav>
 
@@ -192,6 +199,17 @@ nav a.hide{display:none}
 </div>
 </div></section>
 
+<section class="band content" id="content"><div class="wrap reveal">
+<div>
+<h2>My content</h2>
+<p class="lead" style="color:var(--ink)">I run The Elevate Lab on Facebook, where I share short videos and posts about personal growth. Its motto is "Growth through discomfort."</p>
+<p>The page's latest posts and videos show here as they go up.</p>
+<a class="btn fbbtn" href="https://www.facebook.com/TheElevateLab/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.7V4.4c-.3 0-1.3-.1-2.5-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7.5V14h2.7v8z"/></svg>Follow The Elevate Lab</a>
+<p class="note" style="margin-top:14px">If the posts don't load, your browser may be blocking Facebook. The button above opens the page.</p>
+</div>
+<div class="fbframe"><iframe id="fbfeed" title="Latest posts from The Elevate Lab on Facebook" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div>
+</div></section>
+
 <section class="band"><div class="wrap reveal two">
 <div>
 <h2>Tools I use</h2>
@@ -216,7 +234,7 @@ nav a.hide{display:none}
 <button class="btn ghost" id="copy2" type="button">Copy email</button>
 </div>
 <p class="mail" style="margin-top:10px">juanezakyle@gmail.com</p>
-<div class="links"><a href="https://www.linkedin.com/in/kyle-juaneza/" target="_blank" rel="noopener">LinkedIn</a></div>
+<div class="links"><a href="https://www.linkedin.com/in/kyle-juaneza/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.facebook.com/TheElevateLab/" target="_blank" rel="noopener">Facebook</a></div>
 <p class="note" id="note2" aria-live="polite"></p>
 </div>
 <p class="fine">© <span id="yr">2026</span> Kyle Jason Juaneza</p>
@@ -260,6 +278,9 @@ const wire = (b, n) => document.getElementById(b).addEventListener('click', () =
     .catch(() => { el.textContent = "Copy didn't work here. The address is " + addr + "."; });
 });
 wire('copy1','note1'); wire('copy2','note2');
+const feed = document.getElementById('fbfeed');
+const fw = Math.max(180, Math.min(500, Math.round(feed.parentElement.getBoundingClientRect().width || 500)));
+feed.src = 'https://www.facebook.com/plugins/page.php?href=' + encodeURIComponent('https://www.facebook.com/TheElevateLab/') + '&tabs=timeline&width=' + fw + '&height=640&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=false';
 document.getElementById('yr').textContent = new Date().getFullYear();
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.12});
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
