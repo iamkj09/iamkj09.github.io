@@ -10,15 +10,15 @@
 <meta property="og:description" content="Six years of customer service and customer success work. Available for remote support and VA roles.">
 <meta property="og:url" content="https://kylejuaneza.dpdns.org/">
 <meta property="og:image" content="https://kylejuaneza.dpdns.org/photo.jpg">
-<meta name="theme-color" content="#0b6b8f">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b6b8f'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3EKJ%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#0a0b0f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230a0b0f'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' fill='%23d4a94f' text-anchor='middle'%3EKJ%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&family=Montserrat:wght@700;800&display=swap">
 <style>
-:root{color-scheme:light dark;
---sea:light-dark(#bfe3ee,#123341);--land:light-dark(#fbfbf2,#0d1c24);--ink:light-dark(#13242e,#eaf3f5);
---soft:light-dark(#3d5361,#a9c0c9);--brown:light-dark(#a8551b,#e39a62);--accent:light-dark(#0b6b8f,#4fc3e3);--accent-ink:light-dark(#ffffff,#06202b);--accent-soft:light-dark(#e3f2f7,#163a48);
---card:light-dark(#ffffff,#132a35);--line:light-dark(#d8e6ea,#21404d)}
+:root{color-scheme:dark;
+--sea:#0f1e33;--land:#0a0b0f;--ink:#f1ece2;
+--soft:#a8a296;--brown:#e2b85c;--accent:#d4a94f;--accent-ink:#0a0b0f;--accent-soft:#2a2416;
+--card:#16181f;--line:#2a2c34;--navy:#13294a}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
@@ -54,7 +54,7 @@ nav a:hover,nav a:focus-visible{color:var(--accent)}
 .facts span{font-size:14px;color:var(--soft)}
 .cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 20px;border-radius:999px;font:inherit;font-weight:800;border:2px solid var(--accent);background:var(--accent);color:var(--accent-ink);text-decoration:none;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease,background .15s ease}
-.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgb(11 107 143/.28)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgb(212 169 79/.30)}
 .btn.ghost:hover{background:var(--ink);color:var(--land);box-shadow:none}
 .btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
 .btn:focus-visible{outline:3px solid var(--brown);outline-offset:3px}
@@ -140,9 +140,41 @@ nav a.hide{display:none}
 }
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}
 .wa{position:fixed;left:clamp(14px,3vw,28px);bottom:clamp(14px,3vw,28px);z-index:20;display:inline-flex;align-items:center;gap:8px;background:#25d366;color:#06331b;font-weight:800;text-decoration:none;border-radius:999px;padding:12px 18px 12px 14px;box-shadow:0 10px 26px rgb(0 0 0/.25);transition:transform .15s ease}.wa:hover{transform:translateY(-2px)}.wa svg{width:24px;height:24px;fill:currentColor}@media(max-width:560px){.wa span{display:none}.wa{padding:14px}}@media print{.wa{display:none}}
+
+/* Elevate Lab theme */
+h1,h2,h3,nav b{font-family:Montserrat,Overpass,system-ui,sans-serif;letter-spacing:-.01em}
+.eyebrow,.from{letter-spacing:.18em}
+.eyebrow{background:transparent;border:1px solid var(--accent);color:var(--accent)}
+.hero{background:radial-gradient(ellipse at 80% 20%,rgb(19 41 74/.85),transparent 60%),linear-gradient(160deg,#0f1e33 0%,#0a0b0f 75%)}
+.hero h1{background:linear-gradient(90deg,#f1ece2 0%,#f1ece2 55%,#e2b85c 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.photo::before{background:linear-gradient(135deg,#d4a94f,#13294a)}
+.photo img{box-shadow:0 18px 40px rgb(0 0 0/.5);outline:1px solid rgb(212 169 79/.35)}
+.svc,.pbcard,.sheet,.fbframe{border:1px solid var(--line)}
+.svc:hover,.pbcard:hover{border-color:var(--accent)}
+.pbcard{border-top:4px solid var(--accent)}
+.btn.ghost{border-color:var(--accent);color:var(--accent)}
+.btn.ghost:hover{background:var(--accent);color:var(--accent-ink)}
+.sample{background:linear-gradient(180deg,#0f1e33,#0a0b0f)}
+nav{background:rgb(10 11 15/.85)}
+footer{background:linear-gradient(160deg,#13294a,#0a0b0f);color:var(--ink);border-top:1px solid rgb(212 169 79/.4)}
+footer h2,footer p,footer .note,footer .links a{color:var(--ink)}
+footer .btn{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+footer .btn.ghost{background:transparent;color:var(--accent);border-color:var(--accent)}
+
+/* Techy moving background */
+html{background:#0a0b0f}
+body{background:transparent}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(rgb(212 169 79/.05) 1px,transparent 1px),linear-gradient(90deg,rgb(212 169 79/.05) 1px,transparent 1px);background-size:48px 48px;mask-image:radial-gradient(ellipse at 50% 40%,#000 20%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at 50% 40%,#000 20%,transparent 75%)}
+.hero{background:radial-gradient(ellipse at 80% 20%,rgb(19 41 74/.55),transparent 60%),linear-gradient(160deg,rgb(15 30 51/.55) 0%,rgb(10 11 15/.2) 75%)}
+.sample{background:linear-gradient(180deg,rgb(15 30 51/.55),rgb(10 11 15/.35))}
+.content{background:transparent}
+footer{background:linear-gradient(160deg,rgb(19 41 74/.85),rgb(10 11 15/.9))}
+nav{background:rgb(10 11 15/.7)}
 </style>
 </head>
 <body>
+<canvas id="bg" aria-hidden="true"></canvas>
 
 <nav><div class="wrap">
 <b>Kyle <span>Juaneza</span></b>
@@ -342,6 +374,41 @@ links.forEach(a => { const t = document.querySelector(a.getAttribute('href')); i
 }
 </script>
 <a class="wa" href="https://wa.me/639613723661?text=Hi%20Kyle%2C%20I%20found%20your%20portfolio%20and%20I%27d%20like%20to%20ask%20about%20your%20services." target="_blank" rel="noopener" aria-label="Chat with Kyle on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>Chat on WhatsApp</span></a>
+
+<script>
+(() => {
+ const c = document.getElementById('bg'), x = c.getContext('2d');
+ const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+ let w, h, dpr, pts = [], mouse = null, run = true;
+ const size = () => {
+  dpr = Math.min(devicePixelRatio || 1, 2); w = innerWidth; h = innerHeight;
+  c.width = w * dpr; c.height = h * dpr; x.setTransform(dpr, 0, 0, dpr, 0, 0);
+  const n = Math.min(110, Math.round(w * h / 15000));
+  pts = Array.from({length:n}, () => ({x:Math.random()*w, y:Math.random()*h, vx:(Math.random()-.5)*.35, vy:(Math.random()-.5)*.35, r:Math.random()*1.6+.6, g:Math.random()<.7}));
+ };
+ const draw = () => {
+  x.clearRect(0, 0, w, h);
+  const L = 140;
+  for (let i = 0; i < pts.length; i++) {
+   const p = pts[i];
+   if (!still) { p.x += p.vx; p.y += p.vy; if (p.x < 0 || p.x > w) p.vx *= -1; if (p.y < 0 || p.y > h) p.vy *= -1; }
+   for (let j = i + 1; j < pts.length; j++) {
+    const q = pts[j], d = Math.hypot(p.x - q.x, p.y - q.y);
+    if (d < L) { x.strokeStyle = `rgba(212,169,79,${(1 - d / L) * .28})`; x.lineWidth = 1; x.beginPath(); x.moveTo(p.x, p.y); x.lineTo(q.x, q.y); x.stroke(); }
+   }
+   if (mouse) { const d = Math.hypot(p.x - mouse.x, p.y - mouse.y); if (d < 180) { x.strokeStyle = `rgba(226,184,92,${(1 - d / 180) * .5})`; x.beginPath(); x.moveTo(p.x, p.y); x.lineTo(mouse.x, mouse.y); x.stroke(); } }
+   x.fillStyle = p.g ? 'rgba(226,184,92,.85)' : 'rgba(110,150,210,.85)';
+   x.beginPath(); x.arc(p.x, p.y, p.r, 0, Math.PI * 2); x.fill();
+  }
+  if (run && !still) requestAnimationFrame(draw);
+ };
+ addEventListener('resize', () => { size(); if (still) draw(); });
+ addEventListener('pointermove', e => { mouse = {x:e.clientX, y:e.clientY}; });
+ addEventListener('pointerleave', () => { mouse = null; });
+ document.addEventListener('visibilitychange', () => { run = !document.hidden; if (run && !still) requestAnimationFrame(draw); });
+ size(); draw();
+})();
+</script>
 <!--Start of Tawk.to Script-->
 <script type="text/javascript">
 var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
