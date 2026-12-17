@@ -299,7 +299,7 @@ document.querySelectorAll('.pb').forEach(s => spy.observe(s));
 <script>
 (() => {
  const c = document.getElementById('bg'), x = c.getContext('2d');
- const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const sp = matchMedia('(prefers-reduced-motion: reduce)').matches ? .4 : 1;
  let w, h, dpr, pts = [], mouse = null, run = true;
  const size = () => {
   dpr = Math.min(devicePixelRatio || 1, 2); w = innerWidth; h = innerHeight;
@@ -312,7 +312,7 @@ document.querySelectorAll('.pb').forEach(s => spy.observe(s));
   const L = 140;
   for (let i = 0; i < pts.length; i++) {
    const p = pts[i];
-   if (!still) { p.x += p.vx; p.y += p.vy; if (p.x < 0 || p.x > w) p.vx *= -1; if (p.y < 0 || p.y > h) p.vy *= -1; }
+   { p.x += p.vx * sp; p.y += p.vy * sp; if (p.x < 0 || p.x > w) p.vx *= -1; if (p.y < 0 || p.y > h) p.vy *= -1; }
    for (let j = i + 1; j < pts.length; j++) {
     const q = pts[j], d = Math.hypot(p.x - q.x, p.y - q.y);
     if (d < L) { x.strokeStyle = `rgba(212,169,79,${(1 - d / L) * .28})`; x.lineWidth = 1; x.beginPath(); x.moveTo(p.x, p.y); x.lineTo(q.x, q.y); x.stroke(); }
@@ -321,12 +321,12 @@ document.querySelectorAll('.pb').forEach(s => spy.observe(s));
    x.fillStyle = p.g ? 'rgba(226,184,92,.85)' : 'rgba(110,150,210,.85)';
    x.beginPath(); x.arc(p.x, p.y, p.r, 0, Math.PI * 2); x.fill();
   }
-  if (run && !still) requestAnimationFrame(draw);
+  if (run) requestAnimationFrame(draw);
  };
- addEventListener('resize', () => { size(); if (still) draw(); });
+ addEventListener('resize', size);
  addEventListener('pointermove', e => { mouse = {x:e.clientX, y:e.clientY}; });
  addEventListener('pointerleave', () => { mouse = null; });
- document.addEventListener('visibilitychange', () => { run = !document.hidden; if (run && !still) requestAnimationFrame(draw); });
+ document.addEventListener('visibilitychange', () => { const was = run; run = !document.hidden; if (run && !was) requestAnimationFrame(draw); });
  size(); draw();
 })();
 </script>
