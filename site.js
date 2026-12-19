@@ -61,7 +61,8 @@ const LANGS = { en: 'English', fil: 'Filipino' };
     if (skip(node)) return;
     const base = orig.has(node) ? orig.get(node) : node.nodeValue;
     const k = key(base); if (!k) return;
-    const t = dict && dict[k];
+    let t = dict && dict[k];
+    if (!t && dict) { const m = k.match(/^(\d+\.\s+)(.+)$/); if (m && dict[m[2]]) t = m[1] + dict[m[2]]; }
     if (t) { if (!orig.has(node)) orig.set(node, base); const lead = base.match(/^\s*/)[0], tail = base.match(/\s*$/)[0]; const nv = lead + t + tail; if (node.nodeValue !== nv) node.nodeValue = nv; setVal.set(node, nv); }
   }
   function swapAttrs(el) {
