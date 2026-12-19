@@ -10,7 +10,10 @@ nav b{margin-right:0!important}
 .kj-ctrl button{width:32px;padding:0;display:inline-flex;align-items:center;justify-content:center}
 .kj-ctrl button svg{width:16px;height:16px}
 .kj-ctrl select:focus-visible,.kj-ctrl button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-@media(max-width:640px){.kj-avail .l{display:none}.kj-avail .s{display:inline}nav .wrap{gap:10px!important}}
+nav .wrap>*{flex-shrink:0}
+@media(max-width:1399px){.kj-avail .l{display:none}.kj-avail .s{display:inline}}
+html[lang=fil] .kj-avail .l{display:none}html[lang=fil] .kj-avail .s{display:inline}html[lang=fil] nav .wrap{gap:14px}
+@media(max-width:640px){nav .wrap{gap:10px!important}}
 @media(prefers-reduced-motion:reduce){.kj-avail::before{animation:none}}
 @media print{.kj-avail,.kj-ctrl{display:none}}
 
@@ -21,7 +24,7 @@ html[data-theme=light] nav{background:rgb(246 243 236/.88)!important}
 html[data-theme=light] .hero,html[data-theme=light] header{background:radial-gradient(ellipse at 80% 20%,rgb(212 169 79/.20),transparent 60%),linear-gradient(160deg,rgb(232 238 247/.9) 0%,rgb(246 243 236/.5) 75%)!important}
 html[data-theme=light] .hero h1,html[data-theme=light] header h1{background:linear-gradient(90deg,#13294a 0%,#13294a 55%,#a67a1c 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
 html[data-theme=light] .sample{background:linear-gradient(180deg,rgb(232 238 247/.7),rgb(246 243 236/.4))!important}
-html[data-theme=light] footer.band,html[data-theme=light] .cta{background:linear-gradient(160deg,#13294a,#0f1e33)!important;--ink:#f1ece2;--soft:#c9c3b6;--accent:#e2b85c;--brown:#e2b85c;--accent-ink:#0a0b0f;--line:#2b3c58;--card:#1a2a45;color:#f1ece2}
+html[data-theme=light] footer.band,html[data-theme=light] section.cta{background:linear-gradient(160deg,#13294a,#0f1e33)!important;--ink:#f1ece2;--soft:#c9c3b6;--accent:#e2b85c;--brown:#e2b85c;--accent-ink:#0a0b0f;--line:#2b3c58;--card:#1a2a45;color:#f1ece2}
 html[data-theme=light] .pb,html[data-theme=light] .panel,html[data-theme=light] .tcard,html[data-theme=light] .svc,html[data-theme=light] .pbcard,html[data-theme=light] .sheet,html[data-theme=light] .fprev,html[data-theme=light] aside ol,html[data-theme=light] .job,html[data-theme=light] .vcard{box-shadow:0 8px 24px rgb(19 41 74/.08)!important}
 html[data-theme=light] .photo img{box-shadow:0 14px 30px rgb(19 41 74/.25)}
 html[data-theme=light] .kj-avail{color:#0f8a4a;border-color:rgb(15 138 74/.4);background:rgb(15 138 74/.08)}

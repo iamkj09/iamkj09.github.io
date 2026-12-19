@@ -4,7 +4,7 @@
    To add a language: add it to LANGS and put a matching lang/<code>.json file next to this one. */
 const AVAILABILITY = {
   status: 'open',
-  text: { en: ['Open for new clients', 'Open'], fil: ['Tumatanggap ng bagong kliyente', 'Bukas'] }
+  text: { en: ['Open for new clients', 'Available'], fil: ['Tumatanggap ng bagong kliyente', 'Bukas'] }
 };
 const LANGS = { en: 'English', fil: 'Filipino' };
 
