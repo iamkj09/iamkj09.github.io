@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free customer reply generator | Kyle Juaneza</title>
+<meta name="description" content="Free customer service reply generator. Pick a situation like a refund, late order or angry customer and get a ready to send reply.">
+<link rel="canonical" href="https://kylejuaneza.dpdns.org/reply-generator.html">
+<meta property="og:title" content="Free customer reply generator">
+<meta property="og:description" content="Free customer service reply generator. Pick a situation like a refund, late order or angry customer and get a ready to send reply.">
+<meta property="og:url" content="https://kylejuaneza.dpdns.org/reply-generator.html">
+<meta name="theme-color" content="#0a0b0f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230a0b0f'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' fill='%23d4a94f' text-anchor='middle'%3EKJ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&family=Montserrat:wght@700;800&display=swap">
+<style>
+:root{color-scheme:dark;--sea:#0f1e33;--land:#0a0b0f;--ink:#f1ece2;--soft:#a8a296;--brown:#e2b85c;--accent:#d4a94f;--accent-ink:#0a0b0f;--accent-soft:#2a2416;--card:#16181f;--line:#2a2c34;--navy:#13294a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--land);color:var(--ink);font:16.5px/1.65 Overpass,system-ui,sans-serif}
+a{color:var(--accent)}
+h1,h2,h3{line-height:1.12;margin:0}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--land) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:18px;align-items:center;padding:12px max(5vw,16px)}
+nav b{margin-right:auto;font-weight:800} nav b span{color:var(--accent)}
+nav a{color:var(--ink);font-weight:600;text-decoration:none} nav a:hover{color:var(--accent)}
+.wrap{max-width:1180px;margin:0 auto}
+header{background:linear-gradient(160deg,var(--sea),color-mix(in srgb,var(--sea) 70%,var(--land)));padding:clamp(36px,6vw,72px) max(5vw,16px)}
+header h1{font-size:clamp(34px,5.5vw,52px);font-weight:800}
+header p{max-width:62ch;margin:14px 0 0;font-size:17px}
+.eyebrow{display:inline-block;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);background:var(--card);border-radius:999px;padding:5px 12px;margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:999px;font:inherit;font-weight:800;border:2px solid var(--accent);background:var(--accent);color:var(--accent-ink);text-decoration:none;cursor:pointer;margin-top:20px}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink);margin-left:8px}
+main{display:grid;grid-template-columns:260px minmax(0,1fr);gap:clamp(24px,4vw,56px);padding:clamp(28px,4vw,56px) max(5vw,16px)}
+aside ol{position:sticky;top:84px;margin:0;padding:18px 18px 18px 38px;background:var(--card);border-radius:18px;box-shadow:0 8px 24px rgb(0 0 0/.08);font-size:15px}
+aside li{margin:6px 0} aside a{color:var(--ink);text-decoration:none;font-weight:600} aside a.on,aside a:hover{color:var(--accent)}
+.pb{background:var(--card);border-radius:22px;padding:clamp(20px,3vw,36px);margin-bottom:28px;box-shadow:0 10px 30px rgb(0 0 0/.08);border-top:5px solid var(--accent)}
+.pb h2{font-size:clamp(24px,3vw,30px);font-weight:800;margin:4px 0 10px}
+.pb h3{font-size:17px;font-weight:800;margin:22px 0 8px;color:var(--brown)}
+.from{font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin:0}
+.goal{background:var(--accent-soft);border-radius:12px;padding:12px 16px;margin:0}
+.pb ol,.pb ul{margin:0;padding-left:22px} .pb li{margin:6px 0}
+ul.check{list-style:none;padding-left:0} ul.check li{padding-left:28px;position:relative}
+ul.check li::before{content:"";position:absolute;left:2px;top:.35em;width:16px;height:16px;border-radius:5px;border:2px solid var(--accent)}
+ul.quotes{list-style:none;padding:0} ul.quotes li{border-left:4px solid var(--brown);padding:4px 14px;font-style:italic}
+.tpl{width:100%;border-collapse:collapse;font-size:15px;display:block;overflow-x:auto}
+.tpl th,.tpl td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.tpl th{background:var(--accent-soft)}
+pre{background:var(--land);border:1px dashed var(--line);border-radius:12px;padding:14px 16px;font:14.5px/1.6 ui-monospace,Consolas,monospace;white-space:pre-wrap;margin:0}
+footer{padding:28px max(5vw,16px) 48px;color:var(--soft);font-size:15px}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)} aside ol{position:static}}
+@media print{nav,aside,.btn,footer{display:none} main{display:block;padding:0} header{background:none;padding:0 0 16px} .pb{box-shadow:none;border:1px solid #ccc;break-inside:avoid-page} body{background:#fff;color:#000}}
+.wa{position:fixed;left:clamp(14px,3vw,28px);bottom:clamp(14px,3vw,28px);z-index:20;display:inline-flex;align-items:center;gap:8px;background:#25d366;color:#06331b;font-weight:800;text-decoration:none;border-radius:999px;padding:12px 18px 12px 14px;box-shadow:0 10px 26px rgb(0 0 0/.25);transition:transform .15s ease}.wa:hover{transform:translateY(-2px)}.wa svg{width:24px;height:24px;fill:currentColor}@media(max-width:560px){.wa span{display:none}.wa{padding:14px}}@media print{.wa{display:none}}
+
+/* Elevate Lab theme */
+h1,h2,h3,nav b{font-family:Montserrat,Overpass,system-ui,sans-serif;letter-spacing:-.01em}
+.eyebrow{background:transparent;border:1px solid var(--accent);color:var(--accent);letter-spacing:.18em}
+html{background:#0a0b0f} body{background:transparent}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(rgb(212 169 79/.05) 1px,transparent 1px),linear-gradient(90deg,rgb(212 169 79/.05) 1px,transparent 1px);background-size:48px 48px;mask-image:radial-gradient(ellipse at 50% 40%,#000 20%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at 50% 40%,#000 20%,transparent 75%)}
+nav{background:rgb(10 11 15/.7)}
+header{background:radial-gradient(ellipse at 80% 20%,rgb(19 41 74/.55),transparent 60%),linear-gradient(160deg,rgb(15 30 51/.55) 0%,rgb(10 11 15/.2) 75%)}
+header h1{background:linear-gradient(90deg,#f1ece2 0%,#f1ece2 55%,#e2b85c 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pb,aside ol{border:1px solid var(--line);box-shadow:0 10px 30px rgb(0 0 0/.35)}
+.pb{border-top:5px solid var(--accent)}
+.btn.ghost{border-color:var(--accent);color:var(--accent)}
+.btn.ghost:hover{background:var(--accent);color:var(--accent-ink)}
+@media print{#bg,body::before{display:none} html{background:#fff} :root{--ink:#000;--soft:#333;--card:#fff;--land:#fff;--accent:#7a5a14;--brown:#7a5a14;--accent-soft:#f4ecd8;--line:#ccc} header h1{background:none;color:#000}}
+</style>
+<style>
+/* Script tool */
+.tool{display:grid;gap:clamp(22px,3vw,36px);grid-template-columns:minmax(0,1fr);padding:clamp(28px,4vw,56px) max(5vw,16px)}
+@media(min-width:900px){.tool{grid-template-columns:minmax(0,370px) minmax(0,1fr)}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(18px,2.5vw,28px);box-shadow:0 10px 30px rgb(0 0 0/.35);align-self:start}
+.panel.res{border-top:5px solid var(--accent)}
+#f{display:grid;gap:14px}
+#f label,.lbl{display:grid;gap:5px;font-size:14px;font-weight:800;color:var(--ink)}
+#f input,#f select{font:inherit;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--land);color:var(--ink);min-height:44px}
+#f input:focus,#f select:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+.row{display:grid;gap:12px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.seg{display:flex;gap:6px}
+.seg button{flex:1;min-height:44px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--ink);cursor:pointer;font:inherit;font-weight:800}
+.seg button[aria-pressed=true]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.go{min-height:50px;border:0;border-radius:999px;background:var(--accent);color:var(--accent-ink);font:inherit;font-weight:800;font-size:17px;cursor:pointer}
+.go:hover{background:var(--brown)}
+.note{font-size:14px;color:var(--soft);margin:0}
+#out h2{font-size:clamp(22px,3vw,30px);font-weight:800}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:12px}
+.tools{display:flex;gap:8px;flex-wrap:wrap}
+.tools button{min-height:44px;padding:0 16px;border:2px solid var(--accent);border-radius:999px;background:transparent;color:var(--accent);font:inherit;font-weight:800;cursor:pointer}
+.tools button:hover{background:var(--accent);color:var(--accent-ink)}
+.meta{color:var(--soft);font-size:14px;margin:4px 0 0}
+.tl{display:flex;height:10px;border-radius:5px;overflow:hidden;margin:14px 0 18px;gap:2px}
+.tl span{background:var(--navy)}.tl span:first-child{background:var(--accent)}
+.scene{display:grid;grid-template-columns:76px minmax(0,1fr);gap:14px;padding:16px;border-radius:16px;background:var(--land);border:1px solid var(--line);margin-bottom:10px}
+.t{font-family:Montserrat,sans-serif;font-weight:800;font-size:15px}
+.t b{display:block;font-size:12px;font-family:Overpass,sans-serif;font-weight:800;color:var(--accent);margin-top:2px}
+.scene p{margin:3px 0 8px;font-size:15.5px}
+.scene .k{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);display:block}
+.vo{font-size:17px!important;font-weight:600}
+.ost{display:inline-block;background:var(--accent-soft);color:var(--brown);border:1px solid var(--accent);padding:2px 9px;border-radius:8px;font-weight:800;font-size:14px}
+#toast{min-height:22px;font-size:14px;color:var(--accent);font-weight:800}
+.cta{margin:0 max(5vw,16px) clamp(28px,4vw,48px);background:linear-gradient(135deg,var(--navy),var(--sea));border:1px solid var(--accent);border-radius:22px;padding:clamp(22px,3vw,36px)}
+.cta .wrap{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+.cta h2{font-size:clamp(22px,3vw,30px);font-weight:800;margin-bottom:6px}
+.cta p{margin:0;color:var(--ink);opacity:.88;max-width:56ch}
+.cta .btn.ghost{margin-left:0}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+@media(max-width:520px){.row{grid-template-columns:minmax(0,1fr)}.scene{grid-template-columns:minmax(0,1fr)}}
+@media print{.tool{display:block}.panel:first-child,.tools,.cta,.wa{display:none}}
+</style>
+<style>
+.panel h2{font-size:clamp(20px,2.6vw,26px);font-weight:800;margin:0 0 6px}
+.panel h3{font-size:16px;font-weight:800;color:var(--brown);margin:18px 0 8px}
+.out{white-space:pre-wrap;background:var(--land);border:1px solid var(--line);border-radius:14px;padding:16px;font-size:15.5px;line-height:1.6}
+.subj{font-weight:800;margin:0 0 10px}
+ul.ck{list-style:none;padding:0;margin:0}
+ul.ck li{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line)}
+ul.ck input{width:20px;height:20px;min-height:0;accent-color:var(--accent);margin-top:3px;flex:none}
+.q{display:grid;gap:6px;padding:12px 0;border-bottom:1px solid var(--line)}
+.q .opts{display:flex;flex-wrap:wrap;gap:6px}
+.q .opts button{min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--ink);font:inherit;font-weight:700;cursor:pointer}
+.q .opts button[aria-pressed=true]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.meter{height:14px;border-radius:7px;background:var(--land);border:1px solid var(--line);overflow:hidden;margin:12px 0}
+.meter span{display:block;height:100%;background:var(--accent);transition:width .3s}
+.big{font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(30px,5vw,44px);margin:6px 0}
+.lvl-low{color:#5fd38d}.lvl-med{color:var(--brown)}.lvl-high{color:#ff7a6b}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}
+.stat{background:var(--land);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.stat b{display:block;font-family:Montserrat,sans-serif;font-size:24px}
+.stat span{font-size:13px;color:var(--soft)}
+.lead-card{background:var(--land);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:10px}
+.lead-card .top{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center}
+.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;border-radius:999px;padding:3px 10px;border:1px solid var(--line)}
+.tag.over{color:#ff7a6b;border-color:#ff7a6b}.tag.today{color:var(--accent);border-color:var(--accent)}.tag.soon{color:var(--soft)}
+.lead-card p{margin:8px 0 0;font-size:15px}
+.mini{min-height:36px!important;padding:0 12px!important;font-size:14px}
+.empty{color:var(--soft);font-style:italic}
+</style>
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<nav><div class="wrap"><b>Kyle <span>Juaneza</span></b><a href="./">Portfolio</a><a href="tools.html">Free tools</a><a href="./#contact">Contact</a></div></nav>
+<header><div class="wrap">
+<span class="eyebrow">Free tool</span>
+<h1>Customer reply generator</h1>
+<p>Pick a situation and a tone and get a calm, clear reply you can send right away, based on how I handled customers for six years.</p>
+<p style="margin-top:16px"><a class="btn ghost" style="margin-left:0" href="tools.html">All free tools</a></p>
+</div></header>
+<div class="tool wrap">
+<div class="panel">
+<form id="f" onsubmit="return false">
+<p class="note">Pick a situation and a tone. Fill in names to make it ready to send.</p>
+<label>Situation<select id="sit">
+<option value="refund">Refund request</option><option value="late">Late order</option><option value="angry">Angry customer</option><option value="cancel">Cancellation request</option><option value="damaged">Damaged or wrong item</option><option value="billing">Billing mistake</option></select></label>
+<label>Tone<select id="tone"><option value="friendly">Friendly</option><option value="formal">Formal</option><option value="empathetic">Extra caring</option></select></label>
+<div class="row"><label>Customer's first name<input id="cust" value="Maria"></label><label>Your name<input id="me" value="Alex"></label></div>
+<label>Company name<input id="co" value="Bloom Home Store"></label>
+<label>Order or account number (optional)<input id="ref" value="#10482"></label>
+<label>What you'll do next<select id="act">
+<option value="fix">Fix it now</option><option value="check">Look into it and reply by a set time</option><option value="escalate">Pass it to a specialist</option></select></label>
+<label>Reply by (if checking)<input id="when" value="tomorrow, 5 PM"></label>
+</form>
+</div>
+<div class="panel res">
+<div class="bar"><div><h2>Your reply</h2><p class="meta" id="meta"></p></div><div class="tools"><button type="button" id="again">Another version</button><button type="button" id="copy">Copy</button><button type="button" id="dl">Download .txt</button></div><div id="toast"></div></div>
+<p class="subj" id="subj"></p>
+<div class="out" id="out"></div>
+<h3>Tips before you send</h3>
+<ul class="check" id="tips" style="list-style:none;padding:0;margin:0"></ul>
+</div>
+</div>
+<section class="cta"><div class="wrap">
+<div><h2>Want help answering your customers every day?</h2><p>I handle customer emails and chats for small businesses, so replies go out fast and sound like you.</p></div>
+<div class="btns"><a class="btn" href="https://cal.com/kyle-va-w87cfm/discovery-call" target="_blank" rel="noopener">Book a call</a><a class="btn ghost" href="https://wa.me/639613723661?text=Hi%20Kyle%2C%20I%20used%20your%20reply%20generator%20and%20I%27d%20like%20to%20ask%20about%20customer%20support%20help." target="_blank" rel="noopener">WhatsApp me</a></div>
+</div></section>
+<footer><div class="wrap">This tool works from templates in your browser. Nothing you type is saved or sent anywhere. © <span id="yr">2026</span> Kyle Jason Juaneza</div></footer>
+<script>
+{
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const toast=(m,id='toast')=>{const t=$(id);if(!t)return;t.textContent=m;setTimeout(()=>t.textContent='',2500)};
+async function copyText(t){try{await navigator.clipboard.writeText(t);toast('Copied')}catch{toast('Copy blocked here. Select the text and copy it manually.')}}
+function download(name,t,type='text/plain'){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type}));a.download=name;document.body.appendChild(a);a.click();a.remove();toast('Downloading')}
+document.getElementById('yr').textContent=new Date().getFullYear();
+const CREDIT='\n\nMade with a free tool by Kyle Juaneza: kylejuaneza.dpdns.org/tools.html';
+
+
+let v=0;
+const open={friendly:["Hi {c},","Hi {c}, thanks for reaching out."],formal:["Dear {c},","Hello {c},"],empathetic:["Hi {c},","Hi {c}, thank you for telling us about this."]};
+const close={friendly:["Thanks for your patience, and talk soon!","Thanks again for letting us know."],formal:["Thank you for your patience.","Kind regards,"],empathetic:["I really appreciate your patience while we sort this out.","Thank you for giving us the chance to make this right."]};
+const S={
+refund:{s:"Your refund request{r}",ack:["I'm sorry {p} didn't work out for you.","Thanks for letting us know you'd like a refund{r}."],fix:"I've started your refund{r}. You'll see it on your original payment method within the usual processing time, and I'll email you once it's done.",tip:"Say how long the refund takes, so they don't have to ask again."},
+late:{s:"Update on your order{r}",ack:["I'm sorry your order{r} hasn't arrived yet. I know you were counting on it.","Thanks for checking in about your order{r}, and I'm sorry for the wait."],fix:"I've checked your order and here's where it stands: [add tracking status]. I'll keep an eye on it until it reaches you.",tip:"Paste the real tracking status in the brackets before sending."},
+angry:{s:"We hear you{r}",ack:["I'm really sorry about your experience. You have every right to be upset, and I want to fix this.","Thank you for being honest with us. I'm sorry we let you down."],fix:"Here's what I'm doing right away: [the fix]. You won't need to explain this again, I'll handle it from here.",tip:"Don't argue with how they feel. Name the fix and one clear next step."},
+cancel:{s:"Your cancellation request{r}",ack:["Thanks for letting us know you'd like to cancel{r}.","I've received your request to cancel{r}."],fix:"I've processed your cancellation{r}. You won't be charged again, and you'll get a confirmation email shortly.",tip:"If you offer something to keep them, make it one short line, not a sales pitch."},
+damaged:{s:"Sorry about your order{r}",ack:["I'm so sorry your order{r} arrived damaged or wrong. That's not the experience we want for you.","Thanks for sending this over, and I'm sorry about the mix-up with your order{r}."],fix:"I'm sending a replacement right away at no cost to you. There's no need to return the original unless you'd like to.",tip:"Ask for a photo only if you truly need it, and say why."},
+billing:{s:"About the charge on your account{r}",ack:["Thanks for flagging this charge{r}, and I'm sorry for the confusion.","I'm sorry about the billing mistake{r}. I know surprise charges are stressful."],fix:"I've corrected the charge{r}, and the difference will go back to your original payment method.",tip:"Confirm the exact amount being corrected so the customer can check it."}};
+const ACT={check:"I'm looking into this now and will get back to you by {w} with a clear answer.",escalate:"I've passed this to our specialist team with all the details, so you won't need to repeat yourself. They'll contact you by {w}."};
+function gen(){
+ const c=$('cust').value.trim()||'there',me=$('me').value.trim()||'The team',co=$('co').value.trim()||'our team',ref=$('ref').value.trim(),w=$('when').value.trim()||'tomorrow',sit=$('sit').value,tone=$('tone').value,act=$('act').value;
+ const r=ref?' ('+ref+')':'';const p='your order'+(ref?' '+ref:'');
+ const f=s=>s.replace(/\{c\}/g,c).replace(/\{r\}/g,r).replace(/\{p\}/g,p).replace(/\{w\}/g,w);
+ const d=S[sit];
+ const step=act==='fix'?d.fix:ACT[act];
+ const body=[f(open[tone][v%2]),'',f(d.ack[v%2]),'',f(step),'',f(close[tone][v%2]),'',me,co].join('\n');
+ $('subj').textContent='Subject: '+f(d.s);$('out').textContent=body;
+ $('meta').textContent=$('sit').selectedOptions[0].text+' · '+$('tone').selectedOptions[0].text+' tone';
+ $('tips').innerHTML=[d.tip,'Use the customer\'s name once, not in every line.','Read it out loud once. If it sounds like a robot, change a line.'].map(t=>'<li>'+esc(t)+'</li>').join('');
+}
+const text=()=>$('subj').textContent+'\n\n'+$('out').textContent+CREDIT;
+document.querySelectorAll('#f input,#f select').forEach(e=>e.addEventListener('input',gen));
+$('again').onclick=()=>{v++;gen();toast('New version')};
+$('copy').onclick=()=>copyText($('subj').textContent+'\n\n'+$('out').textContent);
+$('dl').onclick=()=>download('customer-reply.txt',text());
+gen();
+
+}
+</script>
+<a class="wa" href="https://wa.me/639613723661?text=Hi%20Kyle%2C%20I%20found%20your%20portfolio%20and%20I%27d%20like%20to%20ask%20about%20your%20services." target="_blank" rel="noopener" aria-label="Chat with Kyle on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>Chat on WhatsApp</span></a>
+<script>
+(() => {
+ const c = document.getElementById('bg'), x = c.getContext('2d');
+ const sp = matchMedia('(prefers-reduced-motion: reduce)').matches ? .6 : 1;
+ let w, h, dpr, pts = [], mouse = null, run = true;
+ const size = () => {
+  dpr = Math.min(devicePixelRatio || 1, 2); w = innerWidth; h = innerHeight;
+  c.width = w * dpr; c.height = h * dpr; x.setTransform(dpr, 0, 0, dpr, 0, 0);
+  const n = Math.min(110, Math.round(w * h / 15000));
+  pts = Array.from({length:n}, () => ({x:Math.random()*w, y:Math.random()*h, vx:(Math.random()-.5)*.35, vy:(Math.random()-.5)*.35, r:Math.random()*1.6+.6, g:Math.random()<.7}));
+ };
+ const draw = () => {
+  x.clearRect(0, 0, w, h);
+  const L = 140;
+  for (let i = 0; i < pts.length; i++) {
+   const p = pts[i];
+   { p.x += p.vx * sp; p.y += p.vy * sp; if (p.x < 0 || p.x > w) p.vx *= -1; if (p.y < 0 || p.y > h) p.vy *= -1; }
+   for (let j = i + 1; j < pts.length; j++) {
+    const q = pts[j], d = Math.hypot(p.x - q.x, p.y - q.y);
+    if (d < L) { x.strokeStyle = `rgba(212,169,79,${(1 - d / L) * .28})`; x.lineWidth = 1; x.beginPath(); x.moveTo(p.x, p.y); x.lineTo(q.x, q.y); x.stroke(); }
+   }
+   if (mouse) { const d = Math.hypot(p.x - mouse.x, p.y - mouse.y); if (d < 180) { x.strokeStyle = `rgba(226,184,92,${(1 - d / 180) * .5})`; x.beginPath(); x.moveTo(p.x, p.y); x.lineTo(mouse.x, mouse.y); x.stroke(); } }
+   x.fillStyle = p.g ? 'rgba(226,184,92,.85)' : 'rgba(110,150,210,.85)';
+   x.beginPath(); x.arc(p.x, p.y, p.r, 0, Math.PI * 2); x.fill();
+  }
+  if (run) requestAnimationFrame(draw);
+ };
+ addEventListener('resize', size);
+ addEventListener('pointermove', e => { mouse = {x:e.clientX, y:e.clientY}; });
+ addEventListener('pointerleave', () => { mouse = null; });
+ document.addEventListener('visibilitychange', () => { const was = run; run = !document.hidden; if (run && !was) requestAnimationFrame(draw); });
+ size(); draw();
+})();
+</script>
+<!--Start of Tawk.to Script-->
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/6b23868aa033a743d043b5bd/1ka1cb3c2';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+<!--End of Tawk.to Script-->
+</body>
+</html>
