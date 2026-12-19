@@ -136,6 +136,7 @@ ul.ck input{width:20px;height:20px;min-height:0;accent-color:var(--accent);margi
 .lead-card p{margin:8px 0 0;font-size:15px}
 .mini{min-height:36px!important;padding:0 12px!important;font-size:14px}
 .empty{color:var(--soft);font-style:italic}
+ul.dots{list-style:none;padding:0;margin:0} ul.dots li{position:relative;padding:4px 0 4px 22px} ul.dots li::before{content:"";position:absolute;left:4px;top:.85em;width:8px;height:8px;border-radius:50%;background:var(--accent)}
 </style>
 </head>
 <body>
@@ -157,7 +158,7 @@ ul.ck input{width:20px;height:20px;min-height:0;accent-color:var(--accent);margi
 <div class="big" id="lvl">Not scored yet</div>
 <div class="meter"><span id="bar" style="width:0"></span></div>
 <p class="note" id="score"></p>
-<h3>Warning signs</h3><ul class="check" id="why" style="list-style:none;padding:0;margin:0"></ul>
+<h3>Warning signs</h3><ul class="dots" id="why"></ul>
 <h3>Next steps</h3><ol id="next" style="margin:0;padding-left:22px"></ol>
 </div>
 </div>
