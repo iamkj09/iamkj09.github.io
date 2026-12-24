@@ -1,0 +1,17 @@
+/* Intro ad: plays muted on arrival (browsers only allow sound after a tap), once per visit. ?intro=1 replays it. */
+html:not(.intro) #intro{display:none}
+html.intro body{overflow:hidden}
+html.intro .fx-bar{display:none}
+#intro{position:fixed;inset:0;z-index:55;background:#000;transition:opacity .7s ease}
+#intro.out{opacity:0;pointer-events:none}
+#intro video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000}
+#intro .prog{position:absolute;left:0;right:0;bottom:0;height:3px;background:rgb(255 255 255/.12);z-index:3}
+#intro .prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,#d4a94f,#e2b85c);box-shadow:0 0 12px rgb(226 184 92/.8)}
+#intro button{position:absolute;z-index:4;font:500 12px/1 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:#f1ece2;background:rgb(0 0 0/.45);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgb(255 255 255/.22);border-radius:999px;padding:11px 16px;cursor:pointer;transition:border-color .2s ease,color .2s ease,background .2s ease}
+#intro button:hover,#intro button:focus-visible{border-color:#e2b85c;color:#e2b85c;outline:0}
+#intro .skip{right:clamp(14px,3vw,32px);bottom:clamp(18px,4vh,40px)}
+#intro .snd{left:clamp(14px,3vw,32px);bottom:clamp(18px,4vh,40px);display:inline-flex;align-items:center;gap:10px;border-color:rgb(226 184 92/.7);animation:nudge 2.4s ease-in-out infinite}
+#intro .snd .ic{width:16px;height:16px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 9v6h4l5 4V5L8 9H4z'/%3E%3Cpath d='M16 9l6 6M22 9l-6 6' stroke='black' stroke-width='2'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 9v6h4l5 4V5L8 9H4z'/%3E%3Cpath d='M16 9l6 6M22 9l-6 6' stroke='black' stroke-width='2'/%3E%3C/svg%3E") center/contain no-repeat}
+#intro .snd[aria-pressed=true]{animation:none;border-color:rgb(255 255 255/.22)}
+#intro .snd[aria-pressed=true] .ic{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 9v6h4l5 4V5L8 9H4z'/%3E%3Cpath d='M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12' fill='none' stroke='black' stroke-width='2'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 9v6h4l5 4V5L8 9H4z'/%3E%3Cpath d='M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12' fill='none' stroke='black' stroke-width='2'/%3E%3C/svg%3E")}
+@keyframes nudge{0%,100%{box-shadow:0 0 0 0 rgb(226 184 92/.0)}50%{box-shadow:0 0 0 6px rgb(226 184 92/.18)}}
