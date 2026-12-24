@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kylejuaneza.dpdns.org/sitemap.xml
+Sitemap: https://kylejuaneza.online/sitemap.xml

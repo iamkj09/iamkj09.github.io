@@ -8,8 +8,8 @@
   window.kjIntro = new Promise(r => { done = r; });
   const v = el.querySelector('video'), bar = el.querySelector('.prog i'), snd = el.querySelector('.snd'), lb = snd.querySelector('.lb');
   const wide = innerWidth / innerHeight > 1;
-  v.poster = wide ? 'reel/ad-land.jpg?v=3' : 'reel/ad-port.jpg?v=3';
-  v.src = wide ? 'reel/ad-land.mp4?v=3' : 'reel/ad-port.mp4?v=3';
+  v.poster = wide ? 'reel/ad-land.jpg?v=4' : 'reel/ad-port.jpg?v=4';
+  v.src = wide ? 'reel/ad-land.mp4?v=4' : 'reel/ad-port.mp4?v=4';
   v.muted = true;
   v.play().catch(() => {});
   /* if the video cannot start (data saver, blocked), do not hold the visitor on a black screen */

@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Free customer reply generator | Kyle Juaneza</title>
 <meta name="description" content="Free customer service reply generator. Pick a situation like a refund, late order or angry customer and get a ready to send reply.">
-<link rel="canonical" href="https://kylejuaneza.dpdns.org/reply-generator.html">
+<link rel="canonical" href="https://kylejuaneza.online/reply-generator.html">
 <meta property="og:title" content="Free customer reply generator">
 <meta property="og:description" content="Free customer service reply generator. Pick a situation like a refund, late order or angry customer and get a ready to send reply.">
-<meta property="og:url" content="https://kylejuaneza.dpdns.org/reply-generator.html">
+<meta property="og:url" content="https://kylejuaneza.online/reply-generator.html">
 <meta name="theme-color" content="#0a0b0f">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230a0b0f'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' fill='%23d4a94f' text-anchor='middle'%3EKJ%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -186,7 +186,7 @@ const toast=(m,id='toast')=>{const t=$(id);if(!t)return;t.textContent=m;setTimeo
 async function copyText(t){try{await navigator.clipboard.writeText(t);toast('Copied')}catch{toast('Copy blocked here. Select the text and copy it manually.')}}
 function download(name,t,type='text/plain'){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type}));a.download=name;document.body.appendChild(a);a.click();a.remove();toast('Downloading')}
 document.getElementById('yr').textContent=new Date().getFullYear();
-const CREDIT='\n\nMade with a free tool by Kyle Juaneza: kylejuaneza.dpdns.org/tools.html';
+const CREDIT='\n\nMade with a free tool by Kyle Juaneza: kylejuaneza.online/tools.html';
 
 
 let v=0;
