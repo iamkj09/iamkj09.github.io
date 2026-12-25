@@ -98,3 +98,18 @@ const LANGS = { en: 'English', fil: 'Filipino' };
   sel.addEventListener('change', () => setLang(sel.value));
   setLang(store.get('kj-lang') || 'en');
 })();
+
+/* Visitor analytics (GoatCounter, no cookies) plus click events for the main calls to action. */
+(function () {
+  if (!/kylejuaneza\.online$/.test(location.hostname)) return;
+  const s = document.createElement('script');
+  s.async = true; s.src = 'https://gc.zgo.at/count.js';
+  s.setAttribute('data-goatcounter', 'https://kylejuaneza.goatcounter.com/count');
+  document.head.appendChild(s);
+  const kinds = [[/cal\.com/, 'book-call'], [/^mailto:/, 'email'], [/wa\.me/, 'whatsapp'], [/Kyle-Juaneza-CV\.pdf/, 'cv-download']];
+  document.addEventListener('click', e => {
+    const a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
+    const k = kinds.find(([re]) => re.test(a.getAttribute('href'))); if (!k) return;
+    if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'click-' + k[1], title: (a.textContent || '').trim().slice(0, 60), event: true });
+  }, true);
+})();
